@@ -24,7 +24,9 @@ Google hizmetlerindeki veri işleme hakkında bilgi için [Google Gizlilik Polit
 
 ## Çocuklar ve aileler
 
-Çocuklar çevrimdışı modları hesap oluşturmadan oynayabilir. Ebeveyn veya vasiler, çocuklarının hesabıyla ilgili gizlilik ve silme taleplerini destek adresine iletebilir. Bir talep gönderirken parola, doğrulama kodu veya kimlik belgesi göndermeyin.
+Çocuklar çevrimdışı modları hesap oluşturmadan oynayabilir. Filtrelenmiş Android kapalı test sürümü yaşınızı bir kez sorar. Yaşın kendisi saklanmaz veya sunucuya gönderilmez. Uygulama yalnızca yetişkin özelliklerinin açılıp açılmayacağını cihazda hatırlar. 18 yaş altı oyuncular ve soruyu geçen kişiler misafir olarak oynar. Bu oyuncular için hesap girişi ve reklam isteği kapalıdır.
+
+Ebeveyn veya vasiler, çocuklarının hesabıyla ilgili gizlilik ve silme taleplerini destek adresine iletebilir. Bir talep gönderirken parola, doğrulama kodu veya kimlik belgesi göndermeyin.
 
 ## Hesap silme ve gizlilik talepleri
 
